@@ -1,0 +1,107 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd"> <!-- Root Maven project definition -->
+  
+  <modelVersion>4.0.0</modelVersion>                                    <!-- Maven model version -->
+
+  <groupId>OpencartV121</groupId>                                        <!-- Project group identifier -->
+  <artifactId>OpencartV121</artifactId>                                  <!-- Project artifact name -->
+  <version>0.0.1-SNAPSHOT</version>                                      <!-- Project version (snapshot = under development) -->
+
+  <build>                                                               <!-- Build configuration section -->
+    <pluginManagement>                                                  <!-- Centralized plugin version management -->
+
+      <plugins>
+
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>                   <!-- Maven core plugins -->
+          <artifactId>maven-compiler-plugin</artifactId>                <!-- Compiles Java source code -->
+          <version>3.11.0</version>                                      <!-- Compiler plugin version -->
+        </plugin>
+
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>                   <!-- Maven Surefire plugin -->
+          <artifactId>maven-surefire-plugin</artifactId>                <!-- Executes TestNG / unit tests -->
+          <version>3.2.2</version>                                       <!-- Surefire plugin version -->
+          <configuration>
+            <suiteXmlFiles>                                             <!-- TestNG suite configuration -->
+              <suiteXmlFile>Master.xml</suiteXmlFile>                   <!-- Master TestNG suite file -->
+            </suiteXmlFiles>
+          </configuration>
+        </plugin>
+
+      </plugins>
+
+    </pluginManagement>
+  </build>
+
+  <dependencies>                                                        <!-- Project dependencies -->
+
+    <dependency>
+      <groupId>org.seleniumhq.selenium</groupId>                        <!-- Selenium automation framework -->
+      <artifactId>selenium-java</artifactId>                             <!-- Selenium Java bindings -->
+      <version>4.20.0</version>                                          <!-- Selenium version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>                                 <!-- Apache POI library -->
+      <artifactId>poi</artifactId>                                       <!-- Excel XLS file handling -->
+      <version>5.2.5</version>                                           <!-- POI core version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>                                 <!-- Apache POI OOXML -->
+      <artifactId>poi-ooxml</artifactId>                                 <!-- Excel XLSX file handling -->
+      <version>5.2.5</version>                                           <!-- POI OOXML version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>                       <!-- Log4j logging framework -->
+      <artifactId>log4j-core</artifactId>                                <!-- Log4j core implementation -->
+      <version>2.23.1</version>                                          <!-- Log4j core version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>                       <!-- Log4j API -->
+      <artifactId>log4j-api</artifactId>                                 <!-- Logging API interfaces -->
+      <version>2.23.1</version>                                          <!-- Log4j API version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>                       <!-- SLF4J bridge -->
+      <artifactId>log4j-slf4j-impl</artifactId>                          <!-- SLF4J to Log4j2 binding -->
+      <version>2.23.1</version>                                          <!-- Bridge version -->
+    </dependency>
+
+    <dependency>
+      <groupId>com.aventstack</groupId>                                 <!-- ExtentReports library -->
+      <artifactId>extentreports</artifactId>                             <!-- Test execution reporting -->
+      <version>5.1.1</version>                                           <!-- ExtentReports version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.testng</groupId>                                     <!-- TestNG testing framework -->
+      <artifactId>testng</artifactId>                                    <!-- TestNG dependency -->
+      <version>7.8.0</version>                                           <!-- TestNG version -->
+      <scope>test</scope>                                                <!-- Used only during test execution -->
+    </dependency>
+
+    <dependency>
+      <groupId>commons-io</groupId>                                     <!-- Apache Commons IO -->
+      <artifactId>commons-io</artifactId>                                <!-- File & stream utilities -->
+      <version>2.13.0</version>                                          <!-- Commons IO version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.commons</groupId>                             <!-- Apache Commons Lang -->
+      <artifactId>commons-lang3</artifactId>                             <!-- Utility helpers (String, Object, etc.) -->
+      <version>3.12.0</version>                                          <!-- Commons Lang version -->
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.commons</groupId>                             <!-- Apache Commons Email -->
+      <artifactId>commons-email</artifactId>                             <!-- Email sending utilities -->
+      <version>1.6.0</version>                                           <!-- Commons Email version -->
+    </dependency>
+
+  </dependencies>
+
+</project>
